@@ -1,4 +1,4 @@
-# System Programming Lab (SWE2024) — 2024-1
+# System Programming Lab Project Assignments
 **Instructor**: Hwansoo Han
 
 A lab course for Linux systems programming: file I/O, processes, IPC, sockets, threads, and synchronization.
